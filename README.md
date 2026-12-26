@@ -2,7 +2,7 @@
 
 # Smart Water Monitor
 
-### An IoT-based water tank monitoring and household consumption system with autonomous pump control and a real-time Windows desktop dashboard.**
+### An IoT-based water tank monitoring and household consumption system with autonomous pump control and a real-time Windows desktop dashboard.
 
 </div>
 
@@ -451,12 +451,12 @@ The Windows desktop application is distributed through GitHub Releases as a stan
 
 The installer is built using Inno Setup and includes an uninstaller for removing the application.
 
----
-
 ## Download
 
 Download the latest Windows installer from
 [GitHub Releases](https://github.com/DannieBest/SmartWaterMonitor--Application/releases/latest).
+
+---
 
 ## Future Improvements
 
@@ -479,6 +479,38 @@ Smart Water Monitor has a developed Windows desktop application, a bidirectional
 The public repository provides the documentation and simulator, while the compiled desktop installer is distributed through GitHub Releases.
 
 Physical end-to-end validation is treated separately from software simulation and should be documented based on the results of actual hardware testing.
+
+---
+
+## Licensing
+
+Smart Water Monitor uses separate licensing terms for its
+application and simulator.
+
+### Desktop Application
+
+The Smart Water Monitor desktop application, compiled binaries,
+and installer are proprietary software.
+
+The application source code is maintained privately.
+Downloading the installer does not grant permission to modify,
+repackage, redistribute, or commercially distribute the application.
+
+See the root [LICENSE](LICENSE) file for details.
+
+### Node.js Simulator
+
+The Node.js simulator is distributed under the ISC License.
+You are free to use, modify, and distribute the simulator
+subject to the terms of that license.
+
+See [Simulator/LICENSE](Simulator/LICENSE).
+
+### Documentation and Branding
+
+Project documentation, diagrams, screenshots, logos, icons,
+and branding materials are reserved to the SmartWaterMonitor Project.
+All rights reserved unless otherwise stated.
 
 ---
 
