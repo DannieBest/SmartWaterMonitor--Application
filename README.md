@@ -515,5 +515,5 @@ All rights reserved unless otherwise stated.
 ---
 
 **Smart Water Monitor**  
-*IoT Water Tank Monitoring & Household Consumption System*<br>
+*IoT Water Tank Monitoring & Household Consumption System*<br><br>
 *Copyright (c) 2026 HOLYdave_studios. All rights reserved.*
