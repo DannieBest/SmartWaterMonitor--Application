@@ -1,6 +1,10 @@
+<div align="center">
+
 # Smart Water Monitor
 
-**An IoT-based water tank monitoring and household consumption system with autonomous pump control and a real-time Windows desktop dashboard.**
+### An IoT-based water tank monitoring and household consumption system with autonomous pump control and a real-time Windows desktop dashboard.**
+
+</div>
 
 Smart Water Monitor combines an ESP32-based monitoring and control system with a native Windows desktop application. It provides real-time water tank telemetry, household consumption monitoring, pump status and control, system alerts, and notifications.
 
@@ -203,38 +207,57 @@ It brings the system's monitoring and interaction features together in a single 
 ### Dashboard
 
 <!-- Screenshot: docs/images/dashboard.png -->
-
-*The main dashboard provides a consolidated view of tank level, consumption, pump operation, connectivity, and system status.*
+<p align="center">
+  <img src="docs/images/dashboard.png" 
+  alt="dashboard image" width="650"><br><br>
+  <em>The main dashboard provides a consolidated view of tank level, consumption, pump operation, connectivity, and system status.</em>
+</p>
 
 ### Tank Visualization
 
 <!-- Screenshot: docs/images/tank-visualization.png -->
-
-*Visual representation of the tank's current water level and associated measurements.*
+<p align="center">
+  <img src="docs/images/tank-visualization.png" 
+  alt="tank-visualization image" width="650"><br><br>
+  <em>Visual representation of the tank's current water level and associated measurements.</em>
+</p>
 
 ### Pump Control
 
 <!-- Screenshot: docs/images/pump-control.png -->
-
-*Displays pump operating mode and provides the available manual control actions.*
+<p align="center">
+  <img src="docs/images/pump-control.png" 
+  alt="pump-control image" width="650"><br><br>
+  <em>Displays pump operating mode and provides the available manual control actions.</em>
+</p>
 
 ### Connection Management
 
 <!-- Screenshot: docs/images/connection-panel.png -->
 
-*Provides ESP32 connection configuration and connection-state information.*
+<p align="center">
+  <img src="docs/images/connection-panel.png" 
+  alt="connection-panel image" width="650"><br><br>
+  <em>Provides ESP32 connection configuration and connection-state information.</em>
+</p>
 
 ### Onboarding Experience
 
 <!-- Screenshot: docs/images/onboarding.png -->
-
-*Introduces users to the application and guides them through the initial setup experience.*
+<p align="center">
+  <img src="docs/images/onboarding.png" 
+  alt="onboarding image" width="650"><br><br>
+  <em>Introduces users to the application and guides them through the initial setup experience.</em>
+</p>
 
 ### Windows Notifications
 
 <!-- Screenshot: docs/images/notifications.png -->
-
-*Desktop notifications provide system alerts independently of whether the main dashboard is currently in the foreground.*
+<p align="center">
+  <img src="docs/images/notifications.png" 
+  alt="notifications image" width="650"><br><br>
+  <em>Desktop notifications provide system alerts independently of whether the main dashboard is currently in the foreground.</em>
+</p>
 
 ---
 
@@ -258,14 +281,20 @@ The hardware design includes water-level measurement, flow measurement, pump swi
 ### Wokwi Circuit Simulation
 
 <!-- Screenshot: docs/images/wokwi-circuit.png -->
-
-*The Wokwi circuit illustrates the embedded system's sensor connections, relay interface, and status indicators.*
+<p align="center">
+  <img src="docs/images/wokwi-circuit.png" 
+  alt="wokwi-circuit image" width="650"><br><br>
+  <em>The Wokwi circuit illustrates the embedded system's sensor connections, relay interface, and status indicators.</em>
+</p>
 
 The circuit was also tested using Wokwi to verify the basic firmware and component interactions before physical hardware integration.
 
 <!-- Screenshot: docs/images/wokwi-simulation.png -->
-
-*Wokwi simulation showing the running embedded system and its serial output.*
+<p align="center">
+  <img src="docs/images/wokwi-simulation.png" 
+  alt="wokwi-simulation image" width="650"><br><br>
+  <em>Wokwi simulation showing the running embedded system and its serial output.</em>
+</p>
 
 **Simulation note:** The Wokwi circuit uses an HC-SR04 ultrasonic sensor and a clock generator as simulation substitutes for the intended JSN-SR04T and YF-S201 sensors. These substitutes support functional simulation but do not constitute physical validation of the final sensors.
 
@@ -375,7 +404,7 @@ npm install
 ### 4. Start the Simulator
 
 ```bash
-node server.js
+npm start
 ```
 
 The simulator listens on port `8080`.
@@ -423,6 +452,11 @@ The Windows desktop application is distributed through GitHub Releases as a stan
 The installer is built using Inno Setup and includes an uninstaller for removing the application.
 
 ---
+
+## Download
+
+Download the latest Windows installer from
+[GitHub Releases](https://github.com/DannieBest/SmartWaterMonitor--Application/releases/latest).
 
 ## Future Improvements
 
